@@ -1,0 +1,34 @@
+# Environment
+.env
+*.env.local
+
+# Java
+gramconnect-backend/target/
+gramconnect-backend/uploads/
+*.class
+*.jar
+*.war
+
+# Node / Frontend
+gramconnect-frontend/node_modules/
+gramconnect-frontend/dist/
+gramconnect-frontend/.vite/
+
+# IDE
+.idea/
+*.iml
+.vscode/settings.json
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes
+postgres_data/
+minio_data/
+
+# Logs
+*.log
+logs/

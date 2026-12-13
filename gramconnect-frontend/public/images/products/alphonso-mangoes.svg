@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+    <radialGradient id="mango" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FF7F3F"/>
+      <stop offset="48%" stop-color="#FFB938"/>
+      <stop offset="100%" stop-color="#E58B17"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="462" rx="230" ry="38" fill="#D5C6AA" opacity="0.55"/>
+  <!-- Leaf -->
+  <path d="M405 168 C465 130 535 150 545 190 C495 215 435 202 405 168 Z" fill="#4C8C3A"/>
+  <!-- Back mango -->
+  <g transform="translate(360,185) rotate(12)">
+    <path d="M90 10 C175 10 218 90 198 180 C180 250 112 275 55 245 C5 218 -10 135 18 70 C36 28 60 10 90 10 Z" fill="#F09A24"/>
+  </g>
+  <!-- Front mango -->
+  <g transform="translate(215,175) rotate(-14)">
+    <path d="M105 10 C198 10 245 102 222 200 C200 282 124 308 62 274 C6 244 -12 150 20 78 C40 32 68 10 105 10 Z" fill="url(#mango)"/>
+    <ellipse cx="78" cy="95" rx="28" ry="48" fill="#FFD36B" opacity="0.45" transform="rotate(-18 78 95)"/>
+  </g>
+  <!-- Stem -->
+  <path d="M335 152 Q342 182 330 205" stroke="#5E4223" stroke-width="8" stroke-linecap="round" fill="none"/>
+</svg>

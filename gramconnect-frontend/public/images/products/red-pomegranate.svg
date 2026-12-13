@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+    <radialGradient id="pom" cx="38%" cy="34%" r="65%">
+      <stop offset="0%" stop-color="#E64A5C"/>
+      <stop offset="55%" stop-color="#B91E35"/>
+      <stop offset="100%" stop-color="#7E0F20"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="465" rx="230" ry="36" fill="#D5C6AA" opacity="0.55"/>
+  <!-- Crown -->
+  <path d="M292 162 L308 128 L328 152 L348 126 L365 158 Z" fill="#9E1A2E"/>
+  <!-- Whole pomegranate -->
+  <circle cx="330" cy="300" r="142" fill="url(#pom)"/>
+  <ellipse cx="275" cy="245" rx="34" ry="52" fill="#F27987" opacity="0.35" transform="rotate(-22 275 245)"/>
+  <!-- Cut half pomegranate -->
+  <g transform="translate(415,245)">
+    <path d="M18 110 C18 32 82 -10 148 12 C210 34 235 102 212 165 C186 218 102 232 45 190 C22 172 18 142 18 110 Z" fill="#A91B30"/>
+    <path d="M32 110 C32 44 88 8 144 26 C195 44 218 102 198 156 C175 202 104 214 55 178 C36 164 32 138 32 110 Z" fill="#F7E5C8"/>
+    <!-- Arils -->
+    <g fill="#C81D3A">
+      <circle cx="88" cy="74" r="11"/><circle cx="112" cy="64" r="11"/><circle cx="138" cy="68" r="11"/>
+      <circle cx="72" cy="98" r="11"/><circle cx="96" cy="96" r="11"/><circle cx="122" cy="92" r="11"/><circle cx="148" cy="94" r="11"/><circle cx="172" cy="100" r="10"/>
+      <circle cx="74" cy="124" r="11"/><circle cx="98" cy="126" r="11"/><circle cx="124" cy="122" r="11"/><circle cx="150" cy="124" r="11"/><circle cx="172" cy="128" r="10"/>
+      <circle cx="88" cy="150" r="11"/><circle cx="114" cy="152" r="11"/><circle cx="140" cy="152" r="11"/><circle cx="162" cy="150" r="10"/>
+      <circle cx="112" cy="174" r="10"/><circle cx="136" cy="174" r="10"/>
+    </g>
+  </g>
+</svg>

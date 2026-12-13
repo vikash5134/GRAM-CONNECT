@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+    <linearGradient id="pod1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4B8B3B"/>
+      <stop offset="50%" stop-color="#6EB04F"/>
+      <stop offset="100%" stop-color="#3C732F"/>
+    </linearGradient>
+    <linearGradient id="pod2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3F7A31"/>
+      <stop offset="50%" stop-color="#5E9E42"/>
+      <stop offset="100%" stop-color="#336227"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="445" rx="250" ry="38" fill="#D5C6AA" opacity="0.55"/>
+  <g transform="rotate(-14 400 320)">
+    <path d="M135 280 Q400 262 665 285 L665 304 Q400 281 135 298 Z" fill="url(#pod2)"/>
+    <path d="M145 304 Q405 286 675 309 L675 330 Q405 307 145 324 Z" fill="url(#pod1)"/>
+    <path d="M130 332 Q395 316 658 338 L658 358 Q395 336 130 351 Z" fill="url(#pod2)"/>
+    <path d="M150 358 Q405 342 665 362 L665 381 Q405 361 150 376 Z" fill="url(#pod1)"/>
+    <path d="M165 268 Q410 250 645 270" stroke="#8AD067" stroke-width="3" fill="none" opacity="0.6"/>
+    <path d="M155 313 Q410 296 665 318" stroke="#9AE076" stroke-width="3" fill="none" opacity="0.7"/>
+    <path d="M160 365 Q410 350 655 370" stroke="#9AE076" stroke-width="2.5" fill="none" opacity="0.6"/>
+    <rect x="380" y="264" width="16" height="122" rx="6" fill="#B68952"/>
+    <rect x="398" y="264" width="12" height="122" rx="5" fill="#9D723E"/>
+    <path d="M388 386 Q372 415 352 426" stroke="#9D723E" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M402 386 Q418 418 438 424" stroke="#B68952" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="472" rx="220" ry="34" fill="#D5C6AA" opacity="0.55"/>
+  <!-- Garland loop -->
+  <path d="M265 135 C235 280 285 425 400 430 C515 425 565 280 535 135" stroke="#3F7A29" stroke-width="10" fill="none"/>
+  <!-- Orange & Yellow marigolds -->
+  <g>
+    <circle cx="265" cy="145" r="34" fill="#FF8C1A"/><circle cx="265" cy="145" r="22" fill="#FFB22B"/>
+    <circle cx="256" cy="215" r="36" fill="#FFBE24"/><circle cx="256" cy="215" r="22" fill="#FFDF59"/>
+    <circle cx="268" cy="285" r="36" fill="#FF7B14"/><circle cx="268" cy="285" r="22" fill="#FFA82B"/>
+    <circle cx="305" cy="352" r="36" fill="#FFBE24"/><circle cx="305" cy="352" r="22" fill="#FFDF59"/>
+    <circle cx="362" cy="402" r="36" fill="#FF7B14"/><circle cx="362" cy="402" r="22" fill="#FFA82B"/>
+    <circle cx="436" cy="402" r="36" fill="#FF7B14"/><circle cx="436" cy="402" r="22" fill="#FFA82B"/>
+    <circle cx="494" cy="352" r="36" fill="#FFBE24"/><circle cx="494" cy="352" r="22" fill="#FFDF59"/>
+    <circle cx="532" cy="285" r="36" fill="#FF7B14"/><circle cx="532" cy="285" r="22" fill="#FFA82B"/>
+    <circle cx="544" cy="215" r="36" fill="#FFBE24"/><circle cx="544" cy="215" r="22" fill="#FFDF59"/>
+    <circle cx="535" cy="145" r="34" fill="#FF8C1A"/><circle cx="535" cy="145" r="22" fill="#FFB22B"/>
+    <!-- Center flower tassel -->
+    <circle cx="400" cy="436" r="42" fill="#E65100"/><circle cx="400" cy="436" r="26" fill="#FF9800"/>
+  </g>
+</svg>

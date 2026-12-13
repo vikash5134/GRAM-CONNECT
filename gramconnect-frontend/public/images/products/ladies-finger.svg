@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+    <linearGradient id="okra" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76BC43"/>
+      <stop offset="55%" stop-color="#4F9630"/>
+      <stop offset="100%" stop-color="#2E631B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="450" rx="235" ry="38" fill="#D5C6AA" opacity="0.55"/>
+  <g transform="translate(150,245) rotate(-18)">
+    <path d="M10 35 Q180 5 390 25 Q420 28 430 35 Q410 46 375 50 Q175 62 12 48 Z" fill="url(#okra)"/>
+    <path d="M35 28 Q200 18 390 34" stroke="#9EE067" stroke-width="3" fill="none" opacity="0.65"/>
+    <path d="M0 32 L18 28 L16 52 L0 46 Z" fill="#3D7624"/>
+  </g>
+  <g transform="translate(175,305) rotate(-8)">
+    <path d="M10 35 Q185 8 405 26 Q435 29 445 36 Q422 48 388 52 Q180 62 12 49 Z" fill="url(#okra)"/>
+    <path d="M35 29 Q210 19 405 35" stroke="#9EE067" stroke-width="3" fill="none" opacity="0.65"/>
+    <path d="M0 32 L18 28 L16 52 L0 46 Z" fill="#3D7624"/>
+  </g>
+  <g transform="translate(160,360) rotate(5)">
+    <path d="M10 35 Q190 10 410 27 Q438 30 448 37 Q425 48 390 52 Q180 62 12 49 Z" fill="url(#okra)"/>
+    <path d="M35 30 Q210 20 410 36" stroke="#9EE067" stroke-width="3" fill="none" opacity="0.65"/>
+    <path d="M0 32 L18 28 L16 52 L0 46 Z" fill="#3D7624"/>
+  </g>
+  <g transform="translate(225,215) rotate(-25)">
+    <path d="M10 30 Q165 8 360 22 Q385 25 395 31 Q375 42 345 45 Q165 54 12 42 Z" fill="url(#okra)"/>
+    <path d="M35 24 Q185 16 355 29" stroke="#A6E672" stroke-width="2.5" fill="none" opacity="0.7"/>
+    <path d="M0 28 L16 24 L14 45 L0 40 Z" fill="#3D7624"/>
+  </g>
+</svg>

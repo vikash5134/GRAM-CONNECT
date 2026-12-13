@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+    <linearGradient id="papSkin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6B83B"/>
+      <stop offset="55%" stop-color="#8CB845"/>
+      <stop offset="100%" stop-color="#588A2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="465" rx="240" ry="36" fill="#D5C6AA" opacity="0.55"/>
+  <!-- Whole papaya -->
+  <g transform="translate(185,155) rotate(-14)">
+    <path d="M95 10 C155 10 198 92 190 190 C182 270 140 315 95 315 C50 315 10 270 5 190 C0 92 38 10 95 10 Z" fill="url(#papSkin)"/>
+    <ellipse cx="66" cy="115" rx="22" ry="62" fill="#FFE07D" opacity="0.35"/>
+  </g>
+  <!-- Cut half showing orange flesh and black seeds -->
+  <g transform="translate(390,195) rotate(12)">
+    <path d="M95 10 C155 10 198 88 190 180 C182 255 140 295 95 295 C50 295 10 255 5 180 C0 88 38 10 95 10 Z" fill="#D69429"/>
+    <path d="M95 24 C144 24 180 92 174 176 C167 242 132 278 95 278 C58 278 24 242 20 176 C15 92 48 24 95 24 Z" fill="#FF7B2B"/>
+    <ellipse cx="95" cy="162" rx="34" ry="72" fill="#E35917"/>
+    <g fill="#2B2118">
+      <circle cx="84" cy="122" r="7"/><circle cx="106" cy="124" r="7"/>
+      <circle cx="78" cy="146" r="7"/><circle cx="96" cy="148" r="7"/><circle cx="112" cy="146" r="7"/>
+      <circle cx="80" cy="172" r="7"/><circle cx="98" cy="174" r="7"/><circle cx="110" cy="170" r="7"/>
+      <circle cx="86" cy="196" r="7"/><circle cx="104" cy="196" r="7"/>
+    </g>
+  </g>
+</svg>

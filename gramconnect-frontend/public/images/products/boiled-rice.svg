@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+    <linearGradient id="bowl" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A85E3B"/>
+      <stop offset="100%" stop-color="#6F371E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="462" rx="220" ry="36" fill="#D5C6AA" opacity="0.6"/>
+  <!-- Mound of parboiled rice -->
+  <path d="M210 278 C240 165 560 165 590 278 Z" fill="#F2E2B8"/>
+  <ellipse cx="400" cy="278" rx="190" ry="44" fill="#EAD7A4"/>
+  <!-- Rice grain texture -->
+  <g fill="#FFF7DF" opacity="0.9">
+    <ellipse cx="320" cy="240" rx="11" ry="5" transform="rotate(-18 320 240)"/>
+    <ellipse cx="355" cy="222" rx="11" ry="5" transform="rotate(14 355 222)"/>
+    <ellipse cx="400" cy="212" rx="12" ry="5" transform="rotate(-5 400 212)"/>
+    <ellipse cx="445" cy="224" rx="11" ry="5" transform="rotate(24 445 224)"/>
+    <ellipse cx="480" cy="245" rx="11" ry="5" transform="rotate(-22 480 245)"/>
+    <ellipse cx="290" cy="264" rx="11" ry="5" transform="rotate(12 290 264)"/>
+    <ellipse cx="342" cy="262" rx="12" ry="5" transform="rotate(-15 342 262)"/>
+    <ellipse cx="395" cy="252" rx="12" ry="5" transform="rotate(8 395 252)"/>
+    <ellipse cx="448" cy="262" rx="11" ry="5" transform="rotate(-18 448 262)"/>
+    <ellipse cx="505" cy="268" rx="11" ry="5" transform="rotate(15 505 268)"/>
+  </g>
+  <!-- Bowl -->
+  <path d="M190 278 C195 405 280 452 400 452 C520 452 605 405 610 278 C545 316 255 316 190 278 Z" fill="url(#bowl)"/>
+  <ellipse cx="400" cy="278" rx="210" ry="38" fill="none" stroke="#BA6D49" stroke-width="8"/>
+</svg>

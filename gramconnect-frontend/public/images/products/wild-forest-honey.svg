@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+    <linearGradient id="honey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFC233"/>
+      <stop offset="55%" stop-color="#E58B12"/>
+      <stop offset="100%" stop-color="#A85305"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="465" rx="220" ry="36" fill="#D5C6AA" opacity="0.6"/>
+  <!-- Glass honey jar -->
+  <g transform="translate(275,135)">
+    <rect x="42" y="0" width="166" height="36" rx="8" fill="#C98A3A"/>
+    <path d="M52 36 L198 36 L220 82 L220 285 C220 310 200 324 125 324 C50 324 30 310 30 285 L30 82 Z" fill="#F7F5EE" stroke="#D2CCB8" stroke-width="4"/>
+    <path d="M38 112 L212 112 L212 280 C212 300 194 314 125 314 C56 314 38 300 38 280 Z" fill="url(#honey)"/>
+    <ellipse cx="125" cy="112" rx="87" ry="14" fill="#FFD35C"/>
+    <rect x="55" y="130" width="14" height="145" rx="7" fill="#FFFFFF" opacity="0.4"/>
+  </g>
+  <!-- Honey dipper -->
+  <g transform="translate(495,215) rotate(28)">
+    <rect x="18" y="48" width="12" height="190" rx="6" fill="#B97D3C"/>
+    <ellipse cx="24" cy="34" rx="24" ry="26" fill="#A4682A"/>
+    <line x1="2" y1="24" x2="46" y2="24" stroke="#7E4C1B" stroke-width="4"/>
+    <line x1="0" y1="34" x2="48" y2="34" stroke="#7E4C1B" stroke-width="4"/>
+    <line x1="2" y1="44" x2="46" y2="44" stroke="#7E4C1B" stroke-width="4"/>
+  </g>
+</svg>

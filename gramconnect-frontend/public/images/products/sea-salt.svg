@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+    <linearGradient id="bowl" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A86B3E"/>
+      <stop offset="100%" stop-color="#6F4121"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="462" rx="220" ry="36" fill="#D5C6AA" opacity="0.6"/>
+  <!-- Salt crystal heap -->
+  <path d="M210 278 C242 162 558 162 590 278 Z" fill="#FFFFFF"/>
+  <ellipse cx="400" cy="278" rx="190" ry="42" fill="#F2F4F6"/>
+  <g fill="#E2E8EE" opacity="0.9">
+    <polygon points="335,232 348,224 358,236 344,244"/>
+    <polygon points="392,208 408,200 416,214 400,222"/>
+    <polygon points="445,230 458,222 468,234 454,242"/>
+    <polygon points="365,256 378,248 388,260 374,268"/>
+    <polygon points="422,254 436,246 446,258 432,266"/>
+  </g>
+  <!-- Wooden bowl -->
+  <path d="M190 278 C195 405 280 452 400 452 C520 452 605 405 610 278 C545 316 255 316 190 278 Z" fill="url(#bowl)"/>
+  <ellipse cx="400" cy="278" rx="210" ry="38" fill="none" stroke="#BD7E4E" stroke-width="8"/>
+  <!-- Scattered crystals -->
+  <polygon points="210,445 222,438 230,448 218,456" fill="#FFFFFF"/>
+  <polygon points="575,442 588,435 596,445 584,452" fill="#FFFFFF"/>
+</svg>

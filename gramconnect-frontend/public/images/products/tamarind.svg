@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+    <linearGradient id="tam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8A4B24"/>
+      <stop offset="60%" stop-color="#5E2D12"/>
+      <stop offset="100%" stop-color="#3D1A08"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="462" rx="235" ry="36" fill="#D5C6AA" opacity="0.6"/>
+  <!-- Tamarind pods -->
+  <g transform="translate(175,205) rotate(-18)">
+    <path d="M20 55 C55 15 110 28 145 42 C185 56 235 45 275 72 C295 86 285 118 255 122 C215 126 175 102 135 102 C95 102 52 115 24 95 C5 82 6 68 20 55 Z" fill="#C49A64"/>
+  </g>
+  <!-- Tamarind pulp mound -->
+  <path d="M225 365 C215 295 275 245 345 258 C385 215 470 220 505 268 C555 272 585 322 565 372 C540 422 440 432 375 415 C305 432 235 410 225 365 Z" fill="url(#tam)"/>
+  <!-- Seeds -->
+  <ellipse cx="325" cy="365" rx="18" ry="13" fill="#2A1208" transform="rotate(-12 325 365)"/>
+  <ellipse cx="435" cy="348" rx="18" ry="13" fill="#2A1208" transform="rotate(20 435 348)"/>
+  <ellipse cx="495" cy="410" rx="19" ry="14" fill="#3B1A0B" transform="rotate(-15 495 410)"/>
+</svg>

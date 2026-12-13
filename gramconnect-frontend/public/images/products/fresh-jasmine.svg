@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="462" rx="235" ry="36" fill="#D5C6AA" opacity="0.55"/>
+  <!-- Banana leaf base -->
+  <ellipse cx="400" cy="365" rx="225" ry="92" fill="#4E9438"/>
+  <path d="M180 365 Q400 355 620 365" stroke="#6EB554" stroke-width="4" fill="none"/>
+  <!-- Jasmine garland strands -->
+  <path d="M225 320 C275 415 525 415 575 320" stroke="#75A64B" stroke-width="6" fill="none"/>
+  <g fill="#FFFFFF" stroke="#E4E7DF" stroke-width="2">
+    <circle cx="245" cy="335" r="22"/><circle cx="280" cy="360" r="24"/><circle cx="322" cy="378" r="25"/>
+    <circle cx="368" cy="388" r="26"/><circle cx="416" cy="388" r="26"/><circle cx="462" cy="380" r="25"/>
+    <circle cx="506" cy="364" r="24"/><circle cx="545" cy="340" r="22"/>
+    <circle cx="310" cy="312" r="22"/><circle cx="355" cy="328" r="24"/><circle cx="400" cy="332" r="25"/>
+    <circle cx="445" cy="328" r="24"/><circle cx="490" cy="312" r="22"/>
+    <circle cx="360" cy="278" r="21"/><circle cx="402" cy="280" r="22"/><circle cx="444" cy="278" r="21"/>
+  </g>
+  <g fill="#E7D88A">
+    <circle cx="245" cy="335" r="5"/><circle cx="280" cy="360" r="5"/><circle cx="322" cy="378" r="5"/>
+    <circle cx="368" cy="388" r="5"/><circle cx="416" cy="388" r="5"/><circle cx="462" cy="380" r="5"/>
+    <circle cx="506" cy="364" r="5"/><circle cx="545" cy="340" r="5"/>
+    <circle cx="400" cy="332" r="5"/><circle cx="402" cy="280" r="5"/>
+  </g>
+</svg>

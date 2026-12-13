@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+    <radialGradient id="guava" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#A8DF65"/>
+      <stop offset="60%" stop-color="#6EB540"/>
+      <stop offset="100%" stop-color="#457E25"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="462" rx="230" ry="36" fill="#D5C6AA" opacity="0.55"/>
+  <!-- Leaf -->
+  <path d="M310 155 C250 120 190 142 182 182 C230 205 280 192 310 155 Z" fill="#3E7C26"/>
+  <!-- Whole guava -->
+  <circle cx="315" cy="300" r="132" fill="url(#guava)"/>
+  <ellipse cx="265" cy="248" rx="30" ry="44" fill="#D3F29B" opacity="0.4" transform="rotate(-20 265 248)"/>
+  <path d="M312 142 L318 172" stroke="#5A4024" stroke-width="8" stroke-linecap="round"/>
+  <!-- Cut pink guava half -->
+  <g transform="translate(405,245)">
+    <circle cx="115" cy="115" r="106" fill="#5D9E35"/>
+    <circle cx="115" cy="115" r="95" fill="#F8A3A8"/>
+    <circle cx="115" cy="115" r="68" fill="#F17882"/>
+    <g fill="#FDE5B6">
+      <circle cx="95" cy="95" r="3.5"/><circle cx="115" cy="88" r="3.5"/><circle cx="135" cy="96" r="3.5"/>
+      <circle cx="88" cy="115" r="3.5"/><circle cx="115" cy="116" r="3.5"/><circle cx="140" cy="116" r="3.5"/>
+      <circle cx="96" cy="136" r="3.5"/><circle cx="116" cy="142" r="3.5"/><circle cx="134" cy="135" r="3.5"/>
+    </g>
+  </g>
+</svg>

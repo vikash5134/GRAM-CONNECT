@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="462" rx="225" ry="36" fill="#D5C6AA" opacity="0.55"/>
+  <!-- Stems & Leaves -->
+  <path d="M400 280 L380 455 M320 290 L385 455 M480 290 L385 455" stroke="#2E6B24" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="305" cy="370" rx="45" ry="20" fill="#3D8530" transform="rotate(-25 305 370)"/>
+  <ellipse cx="485" cy="365" rx="45" ry="20" fill="#3D8530" transform="rotate(28 485 365)"/>
+  <!-- Left rose -->
+  <g transform="translate(245,195)">
+    <circle cx="65" cy="65" r="64" fill="#B5172E"/>
+    <circle cx="65" cy="65" r="48" fill="#D9233E"/>
+    <circle cx="65" cy="65" r="32" fill="#EE425C"/>
+    <circle cx="65" cy="65" r="16" fill="#9E1126"/>
+  </g>
+  <!-- Right rose -->
+  <g transform="translate(425,195)">
+    <circle cx="65" cy="65" r="64" fill="#B5172E"/>
+    <circle cx="65" cy="65" r="48" fill="#D9233E"/>
+    <circle cx="65" cy="65" r="32" fill="#EE425C"/>
+    <circle cx="65" cy="65" r="16" fill="#9E1126"/>
+  </g>
+  <!-- Center rose -->
+  <g transform="translate(330,135)">
+    <circle cx="70" cy="70" r="72" fill="#A61428"/>
+    <circle cx="70" cy="70" r="54" fill="#D41E39"/>
+    <circle cx="70" cy="70" r="36" fill="#F24963"/>
+    <circle cx="70" cy="70" r="18" fill="#960E21"/>
+  </g>
+</svg>

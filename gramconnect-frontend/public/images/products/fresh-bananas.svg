@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+    <linearGradient id="ban" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE45E"/>
+      <stop offset="65%" stop-color="#F5C428"/>
+      <stop offset="100%" stop-color="#D49E15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="462" rx="235" ry="36" fill="#D5C6AA" opacity="0.55"/>
+  <!-- Bunch stem -->
+  <path d="M275 180 L320 170 L340 210 L285 225 Z" fill="#6E5A28"/>
+  <!-- Back banana -->
+  <path d="M295 205 C380 260 515 280 615 225 C605 268 505 335 370 305 C315 292 280 250 285 215 Z" fill="#E3B21E"/>
+  <!-- Middle banana -->
+  <path d="M285 210 C365 295 505 340 605 290 C595 342 485 405 345 355 C285 332 260 268 275 218 Z" fill="url(#ban)"/>
+  <path d="M310 255 C385 322 490 350 578 312" stroke="#FFF29A" stroke-width="4" fill="none" opacity="0.7"/>
+  <!-- Front banana -->
+  <path d="M272 215 C325 325 450 400 570 368 C550 422 425 462 300 392 C250 362 242 275 265 220 Z" fill="url(#ban)"/>
+  <path d="M288 275 C340 355 435 405 538 386" stroke="#FFF4AA" stroke-width="4" fill="none" opacity="0.75"/>
+  <circle cx="572" cy="368" r="5" fill="#5D461B"/>
+  <circle cx="606" cy="290" r="5" fill="#5D461B"/>
+</svg>

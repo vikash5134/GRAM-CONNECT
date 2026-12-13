@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+    <linearGradient id="gingerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5B976"/>
+      <stop offset="55%" stop-color="#C99249"/>
+      <stop offset="100%" stop-color="#9A6A2C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="455" rx="235" ry="38" fill="#D5C6AA" opacity="0.55"/>
+  <!-- Main ginger root -->
+  <path d="M185 365 C175 315 215 280 265 292 C275 245 318 220 355 242 C372 205 422 195 445 232 C475 225 510 245 505 285 C555 280 595 312 585 358 C572 405 510 412 465 395 C430 420 360 425 320 400 C275 418 195 412 185 365 Z" fill="url(#gingerGrad)"/>
+  <!-- Nodes / rings -->
+  <path d="M265 292 C280 315 282 355 268 388" stroke="#9B6C30" stroke-width="3" fill="none" opacity="0.55"/>
+  <path d="M355 242 C368 275 366 325 348 365" stroke="#9B6C30" stroke-width="3" fill="none" opacity="0.55"/>
+  <path d="M445 232 C455 268 455 318 442 356" stroke="#9B6C30" stroke-width="3" fill="none" opacity="0.55"/>
+  <path d="M505 285 C495 318 492 355 505 385" stroke="#9B6C30" stroke-width="3" fill="none" opacity="0.55"/>
+  <!-- Cut slices -->
+  <g transform="translate(470,382)">
+    <ellipse cx="55" cy="36" rx="46" ry="32" fill="#E8BE76" stroke="#B78139" stroke-width="5"/>
+    <ellipse cx="55" cy="36" rx="34" ry="22" fill="#F9E09E"/>
+  </g>
+</svg>

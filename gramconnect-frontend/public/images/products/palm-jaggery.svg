@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FDFBF6"/>
+      <stop offset="100%" stop-color="#ECE2CE"/>
+    </radialGradient>
+    <linearGradient id="jag1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B96A27"/>
+      <stop offset="100%" stop-color="#723812"/>
+    </linearGradient>
+    <linearGradient id="jag2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C87831"/>
+      <stop offset="100%" stop-color="#834217"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="462" rx="235" ry="36" fill="#D5C6AA" opacity="0.6"/>
+  <!-- Back jaggery block -->
+  <path d="M235 290 L265 215 Q360 198 445 215 L475 290 Z" fill="url(#jag1)"/>
+  <ellipse cx="355" cy="215" rx="90" ry="22" fill="#CC7C36"/>
+  <!-- Front left jaggery block -->
+  <path d="M185 385 L220 295 Q325 275 420 295 L455 385 Q320 422 185 385 Z" fill="url(#jag2)"/>
+  <ellipse cx="320" cy="295" rx="100" ry="24" fill="#DC8C42"/>
+  <!-- Broken pieces -->
+  <path d="M460 355 L505 315 L575 335 L585 385 L510 405 L465 385 Z" fill="url(#jag1)"/>
+  <path d="M415 412 L465 378 L525 395 L515 438 L445 445 Z" fill="url(#jag2)"/>
+</svg>
